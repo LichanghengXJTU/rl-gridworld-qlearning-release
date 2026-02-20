@@ -1,3 +1,9 @@
-# rl-gridworld-qlearning release repository
+# RL Gridworld Q-learning
 
-Initialized by workflow release bootstrap.
+This project demonstrates an auditable RL workflow with a deterministic Gridworld and tabular Q-learning.
+
+## Structure
+- `prompts/`: reusable prompt templates for each workflow stage
+- `derivations/`: mathematical notes and runnable checks
+- `experiments/`: reproducible implementation and artifact generation
+- `reports/`: closure and review reports
